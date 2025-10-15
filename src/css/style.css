@@ -1,0 +1,16 @@
+h1 {
+    color: #008000;
+}
+
+table{
+    border: 2px solid black;
+    width: 500px;
+    border-spacing: 5px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+td{
+    border: 2px solid black;
+}
